@@ -1,4 +1,4 @@
-# World-class Document Processing Pipeline with Ground X
+# World-class Document Processing Pipeline
 
 This application demonstrates how to build a Document Processing Pipeline that processes complex documents with tables, figures, and dense text using GroundX's state-of-the-art parsing technology. Users can upload documents and receive comprehensive insights including extracted text, semantic analysis, key insights, and interactive AI-powered document queries.
 
@@ -78,16 +78,4 @@ The app implements a world-class document processing workflow:
 - **Context Engineering**: Intelligent context preparation for LLM queries
 - **AI Chat Interface**: Interactive Q&A powered by local LLM
 
----
-
-## 📬 Stay Updated with Our Newsletter!
-
-**Get a FREE Data Science eBook** 📖 with 150+ essential lessons in Data Science when you subscribe to our newsletter! Stay in the loop with the latest tutorials, insights, and exclusive resources. [Subscribe now!](https://join.dailydoseofds.com)
-
-[![Daily Dose of Data Science Newsletter](https://github.com/patchy631/ai-engineering/blob/main/resources/join_ddods.png)](https://join.dailydoseofds.com)
-
----
-
-## Contribution
-
-Contributions are welcome! Please fork the repository and submit a pull request with your improvements.
+ontributions are welcome! Please fork the repository and submit a pull request with your improvements.
